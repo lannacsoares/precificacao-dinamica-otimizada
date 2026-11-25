@@ -13,3 +13,5 @@
 | T-003 | 16 GB de memória bastam para carregar um mês de dados lendo só as colunas necessárias e filtrando o Uber; tamanho e número de linhas dos arquivos | D-003, `research.md` | Baixar um mês, ler com o filtro e medir a memória | **feito**: pico de cerca de 0,8 GB, cerca de 5 s |
 | T-004 | O simulador responde em tempo aceitável ao mudar demanda e oferta | D-002 | Rodar o simulador com um cenário e medir o tempo de resposta | a fazer |
 | T-005 | Para uma zona e uma hora isoladas, o preço ótimo do solver bate com a fórmula de equilíbrio da seção 9 de `formulacao-matematica.md` | D-004 | Resolver o modelo para vários valores de demanda e oferta e comparar com a fórmula | **feito**: CBC, Ipopt e Couenne batem com a fórmula (testes e notebook 2.2) |
+
+**Limites definidos em 2026-11-25:** "perto do ótimo" é diferença de até 1% (D-009); "melhorar a previsão" é MAE e WAPE menores que os da referência "mesma zona e hora da semana anterior" (D-008).

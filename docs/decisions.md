@@ -77,3 +77,11 @@ ho = 0{,}2$, $\lambda$ = 10 × preço médio. "Perto do ótimo" é provisoriamen
 - **Alternativas:** média histórica por zona e hora; hora anterior; RMSE ou MAPE.
 - **Decidido por:** a pessoa autora (proposta do agente) · **Data:** 2026-11-25
 - **Situação:** decidida
+
+## D-009 · "Perto do ótimo" é uma diferença de até 1%
+
+- **Decisão:** a metaheurística está perto do ótimo quando a diferença de objetivo em relação ao solver exato é de até 1% em todos os cenários e sementes testados; o relatório mostra o valor medido ao lado.
+- **Motivo:** os resultados da A1 ficaram perto de 0,4%, a versão sem o reparo da suavização ficou a cerca de 9% e seria reprovada, e há folga para os cenários da A2. É um critério do projeto, não do roteiro.
+- **Alternativas:** 0,5%, que pareceria ajustado ao resultado já conhecido.
+- **Decidido por:** a pessoa autora (proposta do agente) · **Data:** 2026-11-25
+- **Situação:** decidida. Substitui a parte de D-006 sobre o critério de 1%; os valores da formulação em D-006 continuam propostos.

@@ -101,7 +101,7 @@ Deduced: projeto acadêmico em Python (otimização matemática e metaheurístic
 
 ## Refinement questions left for later
 
-- [ ] requirements: quanto é "perto" do ótimo exato (1% provisório, D-006). "Melhorar a previsão" foi decidido em D-008.
+- [x] requirements: "perto" do ótimo exato é até 1% (D-009); "melhorar a previsão" está em D-008.
 
 ## Answers
 
@@ -151,12 +151,13 @@ A pessoa pediu que o objetivo reproduzisse o jeito do Uber. A pesquisa (docs/res
 - D-006 · Valores iniciais da formulação e critério de 1% · proposed (agente)
 - D-007 · Ipopt como único solver do relatório da A1 · decided
 - D-008 · Referência e métricas da previsão de demanda · decided
+- D-009 · "Perto do ótimo" é até 1% · decided
 
 ## Open points
 
 - Base de dados: o conjunto HVFHV da TLC (Uber) foi usado e baixado em 2026-10-19 (agosto de 2026); a pessoa autorizou o download.
-- Quanto é "perto" do ótimo: adotado 1% provisoriamente (D-006), a confirmar. "Melhorar a previsão": decidido em 2026-11-25 (D-008).
-- Solvers (Ipopt, CBC, Couenne) não encontrados neste computador em 2026-11-25: 9 de 17 testes falham até rodar `idaes get-extensions`.
+- Quanto é "perto" do ótimo: até 1% (D-009). "Melhorar a previsão": decidido em 2026-11-25 (D-008).
+- Solvers (Ipopt, CBC, Couenne) reinstalados em 2026-11-25 com `idaes get-extensions`; os 17 testes passam.
 - O roteiro v3 (A1_A2) traz a Etapa 6 (apresentação e visualização), que o plano ainda não cobre.
 - A pasta do projeto passou para `C:\Users\lanna\projetos\precificacao-dinamica` em 2026-11-25.
 - Tarefa 1.1: a pessoa ainda não revisou o rascunho da formulação; foi usado sem alteração (D-006).
@@ -166,4 +167,4 @@ A pessoa pediu que o objetivo reproduzisse o jeito do Uber. A pesquisa (docs/res
 
 ## Next question
 
-A1 pronta para entregar (tarefas 1.1 a 1.6, em 2026-10-19). Falta só a entrega em si, que é da autora: enviar `notebooks/A1_precificacao_dinamica.ipynb` e `.html`. Depois, começar a fase 2 pela tarefa 2.1 (previsão de demanda), que pede antes a definição de "melhorar a previsão" (referência e métrica) e de "perto do ótimo".
+A1 pronta para entregar (tarefas 1.1 a 1.6, em 2026-10-19). Falta só a entrega em si, que é da autora: enviar `notebooks/A1_precificacao_dinamica.ipynb` e `.html`. Depois, começar a fase 2 pela tarefa 2.1 (previsão de demanda), com a referência e as métricas de D-008.
