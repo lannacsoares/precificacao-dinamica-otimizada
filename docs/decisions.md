@@ -69,3 +69,11 @@ ho = 0{,}2$, $\lambda$ = 10 × preço médio. "Perto do ótimo" é provisoriamen
 - **Decidido por:** a pessoa autora · **Data:** 2026-10-19
 - **Situação:** decidida. Substitui, para o relatório, a parte de D-005 que usava Ipopt + CBC como referência.
 - **A testar:** na A2, se o MINLP completo (Couenne) merece voltar ao relatório para validar a relaxação.
+
+## D-008 · Referência e métricas da previsão de demanda
+
+- **Decisão:** o modelo de ML melhora a previsão se tiver erro menor que a referência "mesma zona e hora da semana anterior", medido por MAE e WAPE.
+- **Motivo:** referência simples, que já captura o ciclo diário e semanal; o MAE é lido em corridas por hora e o WAPE em porcentagem do volume total.
+- **Alternativas:** média histórica por zona e hora; hora anterior; RMSE ou MAPE.
+- **Decidido por:** a pessoa autora (proposta do agente) · **Data:** 2026-11-25
+- **Situação:** decidida

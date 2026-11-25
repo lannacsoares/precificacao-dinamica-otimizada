@@ -101,7 +101,7 @@ Deduced: projeto acadêmico em Python (otimização matemática e metaheurístic
 
 ## Refinement questions left for later
 
-- [ ] requirements: quanto é "perto" do ótimo exato, e "melhorar a previsão" em relação a qual referência e métrica. Necessário para a tarefa 2.1 e para o plano de testes.
+- [ ] requirements: quanto é "perto" do ótimo exato (1% provisório, D-006). "Melhorar a previsão" foi decidido em D-008.
 
 ## Answers
 
@@ -149,11 +149,16 @@ A pessoa pediu que o objetivo reproduzisse o jeito do Uber. A pesquisa (docs/res
 - D-004 · Objetivo do preço: receita sujeita à saúde do mercado · decided
 - D-005 · Recorte da A1 e solver de referência no dia inteiro · proposed (agente)
 - D-006 · Valores iniciais da formulação e critério de 1% · proposed (agente)
+- D-007 · Ipopt como único solver do relatório da A1 · decided
+- D-008 · Referência e métricas da previsão de demanda · decided
 
 ## Open points
 
 - Base de dados: o conjunto HVFHV da TLC (Uber) foi usado e baixado em 2026-10-19 (agosto de 2026); a pessoa autorizou o download.
-- Quanto é "perto" do ótimo: adotado 1% provisoriamente (D-006), a confirmar. "Melhorar a previsão": sem referência nem métrica, necessário na tarefa 2.1.
+- Quanto é "perto" do ótimo: adotado 1% provisoriamente (D-006), a confirmar. "Melhorar a previsão": decidido em 2026-11-25 (D-008).
+- Solvers (Ipopt, CBC, Couenne) não encontrados neste computador em 2026-11-25: 9 de 17 testes falham até rodar `idaes get-extensions`.
+- O roteiro v3 (A1_A2) traz a Etapa 6 (apresentação e visualização), que o plano ainda não cobre.
+- A pasta do projeto passou para `C:\Users\lanna\projetos\precificacao-dinamica` em 2026-11-25.
 - Tarefa 1.1: a pessoa ainda não revisou o rascunho da formulação; foi usado sem alteração (D-006).
 - D-005 (recorte do dia e solver de referência) e D-006 (valores iniciais) são propostas do agente, a confirmar.
 - Nomes das funções do contrato de interface: `carregar_dados`, `resolver_exato`, `resolver_metaheuristica`, `comparar` existem; `resolver_exato` e `resolver_metaheuristica` recebem uma `Instancia` (zonas × horas) em vez de região, hora, demanda e oferta soltas; `prever_demanda` é da A2. Ajustar `interface-contract.md` na A2.
