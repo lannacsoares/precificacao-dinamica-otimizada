@@ -1,6 +1,6 @@
 # Integração com a otimização
 
-**Fase:** 2 · A2 (07/12) · **Situação:** não iniciada
+**Fase:** 2 · A2 (07/12) · **Situação:** pronta para a autora conferir (2026-11-30)
 
 ## O que faz
 
@@ -23,13 +23,13 @@ Os 7 dias de teste (25 a 31/08/2026) e as 10 zonas de maior volume antes da sema
 
 ## Pronta quando
 
-- [ ] O pipeline roda do carregamento até os dois preços, em dados reais.
-- [ ] A demanda do modelo de ML entra como parâmetro da otimização.
-- [ ] Nenhum parâmetro do dia testado usa dados desse dia ou posteriores.
-- [ ] Os quatro cenários têm receita, corridas atendidas, fila acima do limite e valor do objetivo.
-- [ ] O impacto da otimização está medido e descrito, na performance preditiva ou operacional.
-- [ ] O texto diz que o impacto é simulado no modelo (a reação ao preço é assumida) e que vem de uma semana só.
-- [ ] O pipeline é reproduzível.
+- [x] O pipeline roda do carregamento até os dois preços, em dados reais.
+- [x] A demanda do modelo de ML entra como parâmetro da otimização.
+- [x] Nenhum parâmetro do dia testado usa dados desse dia ou posteriores.
+- [x] Os quatro cenários têm receita, corridas atendidas, fila acima do limite e valor do objetivo.
+- [x] O impacto da otimização está medido e descrito, na performance preditiva ou operacional.
+- [x] O texto diz que o impacto é simulado no modelo (a reação ao preço é assumida) e que vem de uma semana só.
+- [x] O pipeline é reproduzível.
 
 ## Vem de
 
@@ -37,4 +37,4 @@ FR-09, roteiro da A2 (etapa 4), `use-cases.md` (UC-02), tarefas 1.4, 1.5 e 2.1.
 
 ## Como testar
 
-A ser escrito na entrega.
+Abrir `notebooks/A2_precificacao_dinamica.html`. Na semana, com o Ipopt, os ganhos de objetivo sobre não otimizar devem ser 17,7% (previsão simples), 17,2% (ML) e 33,4% (demanda real); a última célula de código deve mostrar `segunda execução idêntica: True`. Para refazer (cerca de 15 min): `.venv\Scripts\python scripts\rodar_notebook.py notebooks\A2_precificacao_dinamica.ipynb`.

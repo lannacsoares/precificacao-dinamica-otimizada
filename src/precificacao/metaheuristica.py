@@ -148,7 +148,8 @@ def resolver_metaheuristica(inst: Instancia, ga: ParametrosGA | None = None) -> 
     else:
         def mut_gauss(ind):
             tools.mutGaussian(ind, 0.0, sigma_atual[0], ga.prob_gene)
-            if random.random() < ga.prob_bloco:   # mutação de bloco: desloca um trecho de horas de uma zona
+            # mutação de bloco: desloca um trecho de horas de uma zona (não existe com uma hora só)
+            if nt > 1 and random.random() < ga.prob_bloco:
                 z = random.randrange(nz)
                 tam = random.randint(2, min(ga.max_bloco, nt))
                 ini = random.randrange(nt - tam + 1)

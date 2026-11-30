@@ -94,3 +94,11 @@ ho = 0{,}2$, $\lambda$ = 10 × preço médio. "Perto do ótimo" é provisoriamen
 - **Decidido por:** o agente, pela métrica de D-008; **a confirmar pela autora** · **Data:** 2026-11-25
 - **Situação:** proposta, em uso
 - **A testar:** se mais meses de dados mudam a escolha ou o ganho.
+
+## D-011 · Referências da Etapa 4 calculadas só com o passado
+
+- **Decisão:** no pipeline da A2, a oferta de referência é o percentil 90 das corridas por hora da zona até a véspera; o preço de referência é a tarifa média por corrida da mesma zona e hora do dia nos 7 dias anteriores; as 10 zonas são as de maior volume antes de 25/08. O preço é decidido com a demanda de cada cenário e avaliado com a demanda real.
+- **Motivo:** na A1 a oferta usava o mês inteiro e o preço, o próprio dia, o que deixaria a decisão enxergar o futuro.
+- **Alternativas:** manter o cálculo da A1; preço de referência da semana anterior apenas.
+- **Decidido por:** o agente; **a confirmar pela autora** · **Data:** 2026-11-30
+- **Situação:** proposta, em uso

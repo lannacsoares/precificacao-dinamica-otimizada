@@ -8,7 +8,7 @@ documents_at: docs/
 tasks_at: docs/plan.md
 memory: journal
 observability: journal
-updated: 2026-10-19T12:00:00Z
+updated: 2026-11-30T18:00:00Z
 updated_by: Claude Code
 ---
 
@@ -49,7 +49,8 @@ Deduced: projeto acadêmico em Python (otimização matemática e metaheurístic
 | modeling | closed | 4 of 4 |
 | architecture | closed | 2 of 2 |
 | plan | closed | 1 of 1 |
-| phase-1 (A1) | built | tarefas 1.1 a 1.6 |
+| phase-1 (A1) | closed | 6 of 6 |
+| phase-2 (A2) | open | 4 of 5 |
 
 ## Documents
 
@@ -153,19 +154,19 @@ A pessoa pediu que o objetivo reproduzisse o jeito do Uber. A pesquisa (docs/res
 - D-008 · Referência e métricas da previsão de demanda · decided
 - D-009 · "Perto do ótimo" é até 1% · decided
 - D-010 · Floresta aleatória, previsão um dia à frente · proposed (agente)
+- D-011 · Referências da Etapa 4 calculadas só com o passado · proposed (agente)
 
 ## Open points
 
 - Base de dados: o conjunto HVFHV da TLC (Uber) foi usado e baixado em 2026-10-19 (agosto de 2026); a pessoa autorizou o download.
 - Quanto é "perto" do ótimo: até 1% (D-009). "Melhorar a previsão": decidido em 2026-11-25 (D-008).
-- Solvers (Ipopt, CBC, Couenne) reinstalados em 2026-11-25 com `idaes get-extensions`; os 17 testes passam.
-- O roteiro v3 (A1_A2) traz a Etapa 6 (apresentação e visualização), que o plano ainda não cobre.
-- A pasta do projeto passou para `C:\Users\lanna\projetos\precificacao-dinamica` em 2026-11-25.
+- Fase 2 (tarefas 2.1 a 2.5, com a Etapa 6) construída até 2026-11-30; 40 testes. Falta a autora conferir e entregar.
+- Resultado a discutir: na semana de teste o ML prevê melhor, mas não decide melhor que a previsão simples; isso muda com a elasticidade assumida. Hipótese do viés de subestimação não testada.
+- No notebook da A2, a configuração do algoritmo que intensifica mais foi melhor que a padrão; a padrão foi mantida.
+- D-005, D-006, D-010 e D-011 são propostas do agente, a confirmar.
 - Tarefa 1.1: a pessoa ainda não revisou o rascunho da formulação; foi usado sem alteração (D-006).
-- D-005 (recorte do dia e solver de referência) e D-006 (valores iniciais) são propostas do agente, a confirmar.
-- Nomes das funções do contrato de interface: `carregar_dados`, `resolver_exato`, `resolver_metaheuristica`, `comparar` existem; `resolver_exato` e `resolver_metaheuristica` recebem uma `Instancia` (zonas × horas) em vez de região, hora, demanda e oferta soltas; `prever_demanda` é da A2. Ajustar `interface-contract.md` na A2.
 - Sistema operacional do computador: Windows 11 (registrado).
 
 ## Next question
 
-Tarefa 2.1 (previsão de demanda) construída em 2026-11-25, à espera da conferência da autora (D-010 a confirmar). Depois: tarefa 2.2, integração com a otimização. Para a 2.2: usar um dia da semana de teste (25 a 31/08), e lembrar que a oferta de referência usa o mês inteiro. Entrega da A2 em 07/12/2026.
+A autora conferir a A2 (notebooks em HTML, simulador, `docs/roteiro-apresentacao.md`) e entregar até 07/12/2026.

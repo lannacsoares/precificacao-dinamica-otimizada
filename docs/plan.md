@@ -15,7 +15,7 @@
 | Fase | O que entrega | Pronta quando |
 |---|---|---|
 | 1 · A1 (19/10) | Formulação matemática, modelo exato resolvido com solver e metaheurística com DEAP, com relatório | Os três funcionam sobre a mesma instância e o relatório da A1 está entregue |
-| 2 · A2 (07/12) | Previsão de demanda com ML integrada à otimização, simulador, comparação entre os métodos e relatório | O simulador mostra os dois preços, a comparação está escrita e o relatório da A2 está entregue |
+| 2 · A2 (07/12) | Previsão de demanda com ML integrada à otimização, comparação entre os métodos, simulador com dashboard e relatório (etapas 4, 5 e 6) | O simulador mostra os dois preços, o dashboard mostra as métricas, a comparação está escrita e o relatório da A2 está entregue |
 
 ## Tarefas
 
@@ -32,9 +32,11 @@
 
 1. Previsão de demanda: modelo de ML por região e hora, contra uma referência simples. Especificação: `specs/02-01-previsao-de-demanda.md`
 2. Integração com a otimização: a demanda prevista alimenta os dois métodos, no pipeline com dados reais. Especificação: `specs/02-02-integracao-ml-otimizacao.md`
-3. Simulador: a tela única em Streamlit. Especificação: `specs/02-03-simulador.md`
+3. Simulador e dashboard: aplicativo em Streamlit com as abas "Simulador" e "Resultados" (etapa 6). Especificação: `specs/02-03-simulador.md`
 4. Comparação: exato contra metaheurística em tempo, memória, convergência e sensibilidade. Especificação: `specs/02-04-comparacao.md`
 5. Entrega da A2: relatório e apresentação. Especificação: `specs/02-05-entrega-a2.md`
+
+**Ordem de execução da fase 2** (2026-11-30): 2.1, 2.2, **2.4**, **2.3**, 2.5. A comparação vem antes do dashboard porque ele mostra os resultados dela. Os números das tarefas não mudam.
 
 ## O que depende da pessoa
 

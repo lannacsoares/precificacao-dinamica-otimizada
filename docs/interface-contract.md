@@ -19,7 +19,10 @@
 | `prever_demanda` | Prevê a demanda por região e hora, um dia à frente | Tabela de região por hora; início da previsão; semente | Zona, hora, demanda observada e demanda prevista |
 | `resolver_exato` | Calcula o melhor preço com Pyomo ou PuLP e um solver | Região, hora, demanda, oferta | Preço, tempo e status do solver |
 | `resolver_metaheuristica` | Calcula o melhor preço com algoritmo genético (DEAP) ou Simulated Annealing | Região, hora, demanda, oferta, parâmetros e semente | Preço, tempo e curva de convergência |
-| `comparar` | Compara os dois métodos | Resultados dos dois | Diferença de preço, tempo, memória e sensibilidade |
+| `comparar` | Compara os dois métodos | Instância e resultados dos dois | Diferença de objetivo, de preço e de tempo |
+| `executar_impacto` (`pipeline`) | Pipeline da etapa 4: decide o preço por dia e cenário e avalia com a demanda real | Tabela de região por hora; dias; número de zonas | Uma linha por dia, cenário e método |
+| `medir_recursos`, `sensibilidade`, `explorar_intensificar` (`analise`) | Etapa 5 | Instância | Tempo, CPU, memória, sensibilidade e curvas |
+| `simular` (`simulador`) | O que o simulador calcula | Demanda, oferta, tarifa de referência | Preço dos dois métodos ou o motivo da falha |
 
 ## O que nunca muda sem aviso
 

@@ -24,6 +24,7 @@ O que quem decide o preço precisa conseguir fazer, e o que o roteiro da discipl
 | FR-08 | Resolver o problema com uma metaheurística (algoritmo genético com DEAP, ou Simulated Annealing), com espaço de busca, operadores, parâmetros de controle e função de aptidão definidos | A1 (19/10) | Roteiro, etapa 3 |
 | FR-09 | Prever a demanda por região e horário com um modelo de Machine Learning, num pipeline de dados reais, e mostrar o efeito disso na decisão de preço | A2 (07/12) | Roteiro, etapa 4, e o que a pessoa disse |
 | FR-10 | Comparar o solver exato e a metaheurística em tempo de execução (CPU e memória), convergência, equilíbrio entre explorar e intensificar, e sensibilidade | A2 (07/12) | Roteiro, etapa 5 |
+| FR-11 | Ver num dashboard as métricas e os objetivos do projeto para a base de dados usada | A2 (07/12) | Roteiro, etapa 6 |
 
 ## Requisitos não funcionais
 

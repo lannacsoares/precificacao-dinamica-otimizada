@@ -1,0 +1,5 @@
+,,MAE,WAPE (%)
+todas as zonas,previsão simples,12.524666481378544,16.40821847646142
+todas as zonas,previsão ML,10.47188722930144,13.718929264480673
+10 zonas do recorte,previsão simples,36.489285714285714,13.935186448075507
+10 zonas do recorte,previsão ML,32.392473050162835,12.37062174915518

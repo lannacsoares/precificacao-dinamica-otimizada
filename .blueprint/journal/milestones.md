@@ -11,3 +11,4 @@ Uma linha por marco, o mais novo por último.
 | 2026-10-14 | Arquitetura, decisões D-001 a D-003 e plano de testes prontos | Planejar as tarefas com a stack já decidida |
 | 2026-10-14 | Plano pronto, com 11 tarefas e uma especificação para cada (`docs/plan.md`, `docs/specs/`) | Preparar o repositório e começar pela formulação matemática |
 | 2026-10-19 | Fase 1 (A1) construída: ambiente e solvers, dados, modelo exato, metaheurística, testes e notebook-relatório (`notebooks/A1_precificacao_dinamica.ipynb`) | Entregar a A1 e começar a fase 2 pela previsão de demanda |
+| 2026-11-30 | Fase 2 (A2) construída: pipeline com ML e impacto, comparação com discussão, simulador e dashboard (etapas 4 a 6) | A autora conferir e entregar a A2 até 07/12 |

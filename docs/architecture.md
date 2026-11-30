@@ -32,9 +32,9 @@ Os notebooks e o simulador usam as mesmas funções, então o preço mostrado no
 | Biblioteca `src/precificacao` | Computador da autora, Python 3.10 ou mais novo | Carrega dados, prevê demanda, resolve pelos dois métodos e compara |
 | Pyomo com CBC, Ipopt e Couenne | Computador da autora | Modelo exato e solvers do roteiro |
 | DEAP | Computador da autora | Algoritmo genético da metaheurística |
-| Modelo de ML (A2) | Computador da autora | Previsão de demanda por região e hora; o modelo será escolhido na A2 |
-| Notebooks | Computador da autora | Uma etapa do roteiro por notebook, com o relatório |
-| Simulador (Streamlit) | Computador da autora, com um comando | Tela única de simulação (A2) |
+| Modelo de ML (A2) | Computador da autora | Floresta aleatória, previsão de demanda por zona e hora um dia à frente (D-010) |
+| Notebooks | Computador da autora | Relatórios: A1 (etapas 1 a 3), A2 etapa 4 e A2 etapa 5 |
+| Simulador e dashboard (Streamlit) | Computador da autora, com um comando | Abas "Simulador" e "Resultados" (A2, etapa 6) |
 
 ## Como o código é organizado (proposto)
 
@@ -94,7 +94,4 @@ O detalhe dos campos está em `data-model.md`.
 
 | Nº | Ponto | Depende de |
 |---|---|---|
-| 1 | Confirmar o conjunto de dados HVFHV da TLC (filtro Uber) | A pessoa |
-| 2 | Modelo de ML da previsão de demanda | Início da A2 |
-| 3 | Nomes das funções e a árvore de pastas são propostos | Construção da A1 |
-| 4 | Sistema operacional do computador | A pessoa (T-001) |
+| 1 | Nenhum. Dados: HVFHV de agosto de 2026; modelo de ML: D-010 (proposta); sistema: Windows 11 | |

@@ -42,9 +42,13 @@
 **Quando não há nada para mostrar:** aviso de que não há corridas registradas para essa região e esse horário.
 **Quando algo dá errado:** mensagem dizendo qual método não chegou a uma solução, com o resultado do outro método.
 
+## Resultados (dashboard, etapa 6)
+
+Segunda aba, só de leitura: erro da previsão, os quatro cenários de impacto, diferença entre os métodos, tempo e memória, convergência e sensibilidade. Lê os arquivos de `resultados/`; se faltarem, avisa qual notebook rodar.
+
 ## Como as pessoas se movem entre as telas
 
-Há uma tela só, sem navegação.
+Duas abas no alto da página: "Simulador" e "Resultados".
 
 ## O que fica de fora
 
