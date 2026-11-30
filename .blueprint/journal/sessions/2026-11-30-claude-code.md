@@ -15,6 +15,8 @@ Relembrar o estado, enviar a tarefa 2.1 ao GitHub, registrar as tarefas das etap
 - Tarefa 2.5: README, plano, requisitos, arquitetura, contrato e plano de testes.
 - Corrigido: o algoritmo genético quebrava com uma hora só.
 - `scripts/rodar_notebook.py`: o `nbconvert --execute` não achava o pacote neste computador.
+- Apresentacao em slides (pagina privada no claude.ai, 16 slides), conferida slide a slide.
+- `abrir_dashboard.bat` para a demonstracao ao vivo, so em 127.0.0.1; README reescrito.
 - Etapa 4 rodada duas vezes: as 49 linhas de resultado saíram idênticas (fora o tempo).
 
 ## Decidido
