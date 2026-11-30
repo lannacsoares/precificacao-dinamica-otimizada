@@ -152,6 +152,7 @@ A pessoa pediu que o objetivo reproduzisse o jeito do Uber. A pesquisa (docs/res
 - D-007 · Ipopt como único solver do relatório da A1 · decided
 - D-008 · Referência e métricas da previsão de demanda · decided
 - D-009 · "Perto do ótimo" é até 1% · decided
+- D-010 · Floresta aleatória, previsão um dia à frente · proposed (agente)
 
 ## Open points
 
@@ -167,4 +168,4 @@ A pessoa pediu que o objetivo reproduzisse o jeito do Uber. A pesquisa (docs/res
 
 ## Next question
 
-A1 pronta para entregar (tarefas 1.1 a 1.6, em 2026-10-19). Falta só a entrega em si, que é da autora: enviar `notebooks/A1_precificacao_dinamica.ipynb` e `.html`. Depois, começar a fase 2 pela tarefa 2.1 (previsão de demanda), com a referência e as métricas de D-008.
+Tarefa 2.1 (previsão de demanda) construída em 2026-11-25, à espera da conferência da autora (D-010 a confirmar). Depois: tarefa 2.2, integração com a otimização. Para a 2.2: usar um dia da semana de teste (25 a 31/08), e lembrar que a oferta de referência usa o mês inteiro. Entrega da A2 em 07/12/2026.

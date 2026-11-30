@@ -16,7 +16,7 @@
 | O quê | O que faz | O que precisa | O que devolve |
 |---|---|---|---|
 | `carregar_dados` | Lê os arquivos de corridas e a tabela de zonas e monta a tabela de região por hora | Caminho dos arquivos; filtro da empresa (Uber) | Tabela de região por hora |
-| `prever_demanda` | Prevê a demanda por região e hora | Tabela de região por hora | Demanda prevista |
+| `prever_demanda` | Prevê a demanda por região e hora, um dia à frente | Tabela de região por hora; início da previsão; semente | Zona, hora, demanda observada e demanda prevista |
 | `resolver_exato` | Calcula o melhor preço com Pyomo ou PuLP e um solver | Região, hora, demanda, oferta | Preço, tempo e status do solver |
 | `resolver_metaheuristica` | Calcula o melhor preço com algoritmo genético (DEAP) ou Simulated Annealing | Região, hora, demanda, oferta, parâmetros e semente | Preço, tempo e curva de convergência |
 | `comparar` | Compara os dois métodos | Resultados dos dois | Diferença de preço, tempo, memória e sensibilidade |

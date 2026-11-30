@@ -1,0 +1,9 @@
+método,MAE,WAPE (%),período
+referência: semana anterior,12.104,16.168,validação 18-24
+referência extra: média da hora em 7 dias,17.028,22.746,validação 18-24
+ridge,11.748,15.693,validação 18-24
+floresta_aleatoria,11.06,14.774,validação 18-24
+gradient_boosting,11.198,14.958,validação 18-24
+referência: semana anterior,12.525,16.408,teste 25-31
+referência extra: média da hora em 7 dias,16.944,22.198,teste 25-31
+floresta_aleatoria,10.472,13.719,teste 25-31

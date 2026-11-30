@@ -85,3 +85,12 @@ ho = 0{,}2$, $\lambda$ = 10 × preço médio. "Perto do ótimo" é provisoriamen
 - **Alternativas:** 0,5%, que pareceria ajustado ao resultado já conhecido.
 - **Decidido por:** a pessoa autora (proposta do agente) · **Data:** 2026-11-25
 - **Situação:** decidida. Substitui a parte de D-006 sobre o critério de 1%; os valores da formulação em D-006 continuam propostos.
+
+## D-010 · Floresta aleatória para prever a demanda, um dia à frente
+
+- **Decisão:** prever a demanda das 24 horas de um dia só com dados até a véspera, usando floresta aleatória (scikit-learn, 100 árvores, mínimo de 5 linhas por folha). Treino: 8 a 24/08; teste: 25 a 31/08.
+- **Motivo:** menor erro na validação (18 a 24/08): MAE 11,06, contra 11,20 do gradient boosting, 11,75 da regressão ridge e 12,10 da referência. No teste: MAE 10,47 e WAPE 13,7%, contra 12,53 e 16,4% da referência.
+- **Alternativas:** gradient boosting (quase igual), regressão ridge; prever uma hora à frente, que não serve para planejar o dia.
+- **Decidido por:** o agente, pela métrica de D-008; **a confirmar pela autora** · **Data:** 2026-11-25
+- **Situação:** proposta, em uso
+- **A testar:** se mais meses de dados mudam a escolha ou o ganho.

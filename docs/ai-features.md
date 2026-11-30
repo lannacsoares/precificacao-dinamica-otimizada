@@ -14,7 +14,7 @@
 
 **O que recebe:** a tabela de região por hora montada a partir dos registros públicos de corridas, com horário e região. Não há dados pessoais.
 **O que se espera de volta:** um número de corridas previstas por região e hora, usado como a demanda da otimização.
-**Qual modelo:** ainda não escolhido. A escolha será registrada quando a A2 começar.
+**Qual modelo:** floresta aleatória (D-010).
 **O que a pessoa vê:** a demanda já preenchida no simulador, indicada como prevista, e que pode ser alterada.
 
 ## Quando ele erra
