@@ -25,4 +25,4 @@ Relembrar o estado, enviar a tarefa 2.1 ao GitHub, registrar as tarefas das etap
 ## Em aberto
 
 - Conferência da autora e entrega até 07/12.
-- D-005, D-006, D-010 e D-011 a confirmar.
+- D-005, D-006, D-010 e D-011 confirmadas pela autora no fim da sessão.

@@ -8,7 +8,7 @@ documents_at: docs/
 tasks_at: docs/plan.md
 memory: journal
 observability: journal
-updated: 2026-11-30T18:00:00Z
+updated: 2026-11-30T19:00:00Z
 updated_by: Claude Code
 ---
 
@@ -148,13 +148,13 @@ A pessoa pediu que o objetivo reproduzisse o jeito do Uber. A pesquisa (docs/res
 - D-002 · Streamlit como ferramenta do simulador · decided
 - D-003 · O sistema roda no computador da autora · decided
 - D-004 · Objetivo do preço: receita sujeita à saúde do mercado · decided
-- D-005 · Recorte da A1 e solver de referência no dia inteiro · proposed (agente)
-- D-006 · Valores iniciais da formulação e critério de 1% · proposed (agente)
+- D-005 · Recorte da A1 e solver de referência no dia inteiro · decided
+- D-006 · Valores iniciais da formulação e critério de 1% · decided
 - D-007 · Ipopt como único solver do relatório da A1 · decided
 - D-008 · Referência e métricas da previsão de demanda · decided
 - D-009 · "Perto do ótimo" é até 1% · decided
-- D-010 · Floresta aleatória, previsão um dia à frente · proposed (agente)
-- D-011 · Referências da Etapa 4 calculadas só com o passado · proposed (agente)
+- D-010 · Floresta aleatória, previsão um dia à frente · decided
+- D-011 · Referências da Etapa 4 calculadas só com o passado · decided
 
 ## Open points
 
@@ -163,8 +163,7 @@ A pessoa pediu que o objetivo reproduzisse o jeito do Uber. A pesquisa (docs/res
 - Fase 2 (tarefas 2.1 a 2.5, com a Etapa 6) construída até 2026-11-30; 40 testes. Falta a autora conferir e entregar.
 - Resultado a discutir: na semana de teste o ML prevê melhor, mas não decide melhor que a previsão simples; isso muda com a elasticidade assumida. Hipótese do viés de subestimação não testada.
 - No notebook da A2, a configuração do algoritmo que intensifica mais foi melhor que a padrão; a padrão foi mantida.
-- D-005, D-006, D-010 e D-011 são propostas do agente, a confirmar.
-- Tarefa 1.1: a pessoa ainda não revisou o rascunho da formulação; foi usado sem alteração (D-006).
+- Dos valores de D-006, só a elasticidade da demanda foi testada na A2; a penalidade da fila (λ) pesa no ganho e não foi variada.
 - Sistema operacional do computador: Windows 11 (registrado).
 
 ## Next question

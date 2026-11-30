@@ -47,8 +47,8 @@ Todas as decisões do projeto, num só lugar, a mais nova por último. Uma decis
 - **Decisão:** a instância da A1 é um dia (sábado, 15/08/2026), as 10 zonas de maior volume, 24 horas, do arquivo de agosto de 2026 da TLC. No dia inteiro, o exato de referência é o par **Ipopt (NLP) + CBC (MILP em faixas)**; o **Couenne (MINLP)**, o solver do problema completo, confere o modelo em janelas de até 6 horas de uma zona.
 - **Motivo:** medido em 2026-10-19: o Couenne resolve 6 horas de uma zona em 50 a 140 s e estoura o limite de 30 s com 8 horas, sem chance de tratar 240 preços inteiros e bilineares. O sábado tem 32% das células com demanda acima da oferta (a sexta tem 9%), então mostra preço acima da referência.
 - **Alternativas:** usar só o Couenne (não termina); reduzir o problema para poucas horas (perde o sentido do dia); usar uma sexta (quase tudo no piso).
-- **Decidido por:** o agente, para cumprir o prazo de 19/10; **a confirmar pela autora** · **Data:** 2026-10-19
-- **Situação:** proposta, em uso
+- **Decidido por:** o agente, para cumprir o prazo de 19/10; confirmado pela autora em 2026-11-30 · **Data:** 2026-10-19
+- **Situação:** decidida (a parte do solver de referência foi substituída por D-007)
 - **A testar:** o desempenho do Couenne com tolerâncias mais frouxas, ou outro solver global, se a A2 pedir o MINLP em escala.
 
 ## D-006 · Valores iniciais da formulação e critério de "perto do ótimo"
@@ -57,9 +57,9 @@ Todas as decisões do projeto, num só lugar, a mais nova por último. Uma decis
 ho = 0{,}2$, $\lambda$ = 10 × preço médio. "Perto do ótimo" é provisoriamente **gap de objetivo de até 1%** entre a metaheurística e o solver exato.
 - **Motivo:** a revisão da pessoa estava pendente no dia da entrega; os valores são os do rascunho, todos marcados como assumidos e variados na sensibilidade da A2. O 1% é uma proposta, a pessoa não deu número.
 - **Alternativas:** outros percentis para a oferta, elasticidades estimadas, outro limite de gap.
-- **Decidido por:** o agente (padrões do rascunho); **a confirmar pela autora** · **Data:** 2026-10-19
-- **Situação:** proposta, em uso
-- **A testar:** na A2, a sensibilidade a esses valores.
+- **Decidido por:** o agente (padrões do rascunho); confirmado pela autora em 2026-11-30 · **Data:** 2026-10-19
+- **Situação:** decidida
+- **A testar:** na A2 só a elasticidade da demanda (ε) foi variada entre esses valores. A elasticidade da oferta, o percentil da oferta, o piso, o teto, Δ, ρ e λ não foram testados na A2.
 
 ## D-007 · Ipopt como único solver do relatório da A1
 
@@ -91,8 +91,8 @@ ho = 0{,}2$, $\lambda$ = 10 × preço médio. "Perto do ótimo" é provisoriamen
 - **Decisão:** prever a demanda das 24 horas de um dia só com dados até a véspera, usando floresta aleatória (scikit-learn, 100 árvores, mínimo de 5 linhas por folha). Treino: 8 a 24/08; teste: 25 a 31/08.
 - **Motivo:** menor erro na validação (18 a 24/08): MAE 11,06, contra 11,20 do gradient boosting, 11,75 da regressão ridge e 12,10 da referência. No teste: MAE 10,47 e WAPE 13,7%, contra 12,53 e 16,4% da referência.
 - **Alternativas:** gradient boosting (quase igual), regressão ridge; prever uma hora à frente, que não serve para planejar o dia.
-- **Decidido por:** o agente, pela métrica de D-008; **a confirmar pela autora** · **Data:** 2026-11-25
-- **Situação:** proposta, em uso
+- **Decidido por:** o agente, pela métrica de D-008; confirmado pela autora em 2026-11-30 · **Data:** 2026-11-25
+- **Situação:** decidida
 - **A testar:** se mais meses de dados mudam a escolha ou o ganho.
 
 ## D-011 · Referências da Etapa 4 calculadas só com o passado
@@ -100,5 +100,5 @@ ho = 0{,}2$, $\lambda$ = 10 × preço médio. "Perto do ótimo" é provisoriamen
 - **Decisão:** no pipeline da A2, a oferta de referência é o percentil 90 das corridas por hora da zona até a véspera; o preço de referência é a tarifa média por corrida da mesma zona e hora do dia nos 7 dias anteriores; as 10 zonas são as de maior volume antes de 25/08. O preço é decidido com a demanda de cada cenário e avaliado com a demanda real.
 - **Motivo:** na A1 a oferta usava o mês inteiro e o preço, o próprio dia, o que deixaria a decisão enxergar o futuro.
 - **Alternativas:** manter o cálculo da A1; preço de referência da semana anterior apenas.
-- **Decidido por:** o agente; **a confirmar pela autora** · **Data:** 2026-11-30
-- **Situação:** proposta, em uso
+- **Decidido por:** o agente; confirmado pela autora em 2026-11-30 · **Data:** 2026-11-30
+- **Situação:** decidida
